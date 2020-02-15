@@ -6,4 +6,4 @@ Welcome to SS skiing play!
 
 # Any Problem?
 
-If you find some bugs or have advice,please contact us:wlwdhhh@126.com
+If you find some bugs or have advice,please contact us:bm22698@163.com
