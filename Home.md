@@ -4,8 +4,6 @@ The ice rink has an international standard ice surface, which can hold figure sk
 
 Welcome to SS skiing play!
 
-During the outbreak, some venues have been closed. Sorry for the inconvenience
-
 # Any Problem?
 
 If you find some bugs or have advice,please contact us:wlwdhhh@126.com
